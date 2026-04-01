@@ -5,7 +5,7 @@
 
 ---
 
-- 🔭 I’m currently working at <a href="https://cognio.so/" target="_blank"><u>Cogniolabs.ai</u></a> as a Software Development Engineer  
+- 🔭 I’m currently working at <a href="https://employgenai.co.in" target="_blank"><u>EmployGenAI</u></a> as a Senior Software Engineer  
 - 🌱 I’m currently exploring **LangGraph** & **LangChain**  
 - 👨‍💻 All of my projects are available on [GitHub](https://github.com/Shivamup51/Shivamup51)  
 - 📫 Reach me at **Shivamupadhyay2868@gmail.com**
