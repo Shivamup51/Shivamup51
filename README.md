@@ -1,4 +1,10 @@
-# Hi, I'm Shivam Upadhyay 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Shivam%20Upadhyay&fontColor=ffffff&fontSize=46&animation=fadeIn" alt="Shivam Upadhyay" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Senior+Software+Engineer;Distributed+backends+%26+microservices;Multi-agent+AI+with+LangGraph;Event-driven+systems+with+Kafka" alt="Senior Software Engineer: distributed backends, multi-agent AI, Kafka"/>
+</p>
 
 **Senior Software Engineer at [EmployGenAI](https://employgenai.co.in)** · Delhi, India
 
