@@ -17,21 +17,35 @@ I design and ship distributed backends and multi-agent AI products, from multi-t
 ## Experience
 
 **Senior Software Engineer · EmployGenAI** · Apr 2026 – Present
-- Technical owner of a multi-tenant ERP/CRM platform; lead a team of three
-- Built the work-order scheduling and execution engine, with transactional work-center locks, event-driven and time-based automation, and operation-to-batch completion
+- Technical owner of a multi-tenant ERP/CRM platform on microservices; lead a team of three engineers
+- Built the work-order scheduling and execution engine, with transactional work-center locks, event-driven and time-based automation, partial and shortfall handling, and operation-to-batch completion
 - Designed an append-only, idempotent item genealogy ledger with historical backfill across three services
 - Built a concurrency-safe shop-floor reservation ledger using guarded atomic updates and compensating rollbacks
 - Owned the sales-order-to-dispatch material pipeline, SFG demand planning and goods-receipt valuation with lot, batch and serial traceability
+- Architected event-driven workflows with Apache Kafka, dead-letter queues and real-time notifications, reducing manual data entry by 75% and increasing user engagement by 65%
+- Built authentication and authorization and API gateway integrations
+- Optimized APIs and database queries for 15% faster page loads
 - Co-developed the Kanban and Gantt interfaces for manufacturing execution
+- Drive architecture decisions, mentor developers, work with enterprise customers and lead Azure deployments
 
 **Software Development Engineer · Cognio Labs** · Jan 2025 – Feb 2026
-- Owned the architecture of [DruidX](https://druidx.co/), a multi-tenant agentic AI SaaS, from design to production
-- Defined HLD/LLD and engineering standards across backend and frontend
-- Built RBAC, token and credit billing, Qdrant RAG, long-running agents and SSE streaming
+- Owned the architecture of [DruidX](https://druidx.co/), a multi-tenant agentic AI SaaS, from design to production, serving 300 concurrent users
+- Defined HLD/LLD and engineering standards across the Next.js frontend and FastAPI backend
+- Built multi-agent workflows with LangChain and LangGraph, including human-in-the-loop approvals that cut response latency by 30%
+- Enabled teams to build MCP-enabled agents across 100+ AI models
+- Integrated Qdrant RAG, deep research, long-running agents and SSE streaming
+- Implemented authentication, authorization and RBAC across team workspaces and shared GPTs
+- Designed token and credit-based billing with Dodo Payments for subscriptions and one-time purchases
+- Automated CI/CD with GitHub Actions and added Sentry monitoring, cutting page load times by 70%
+- Launched EduPulse AI, a multilingual learning management system
 
 **Full Stack Engineer · Cocopocco** · Jul 2024 – Jan 2025
-- Took a multi-tenant e-commerce platform from concept to production in 7 months
-- Built live selling with Socket.io, Kafka and Redis, plus Google OAuth, Twilio OTP and Razorpay
+- Built a multi-tenant B2B/B2C e-commerce platform from concept to production in 7 months
+- Set domain-driven service boundaries for Admin, Seller and Customer, enabling independent deployment
+- Built real-time live selling with Socket.io, using Apache Kafka and Redis for events and caching
+- Implemented Google OAuth and Twilio OTP authentication and integrated Razorpay payments
+- Designed MongoDB aggregation pipelines for catalog and product retrieval
+- Deployed on Render and Vercel with Prometheus monitoring
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt=""/>
 
