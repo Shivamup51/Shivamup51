@@ -17,6 +17,15 @@ I design and ship distributed backends and multi-agent AI products, from multi-t
 ## Experience
 
 **Senior Software Engineer · EmployGenAI** · Apr 2026 – Present
+
+*Agentic AI and data platform*
+- Built a natural-language-to-SQL analytics agent (Python, LangChain, PostgreSQL) for business users, returning KPIs, tables and charts
+- Built semantic SQL validation with SQLGlot to catch double counting, mixed units and invented filter values, plus read-only safety guardrails
+- Built data-driven schema discovery: profiling, verified relationships and hybrid lexical and embedding table search
+- Built an incremental MongoDB-to-PostgreSQL sync engine with hash-based diffs, a durable queue, audit trail and crash recovery
+- Built durable, idempotent agent runs, a guarded multi-collection join compiler and forecasting with backtesting
+
+*ERP and manufacturing*
 - Technical owner of a multi-tenant ERP/CRM platform on microservices; lead a team of three engineers
 - Built the work-order scheduling and execution engine, with transactional work-center locks, event-driven and time-based automation, partial and shortfall handling, and operation-to-batch completion
 - Designed an append-only, idempotent item genealogy ledger with historical backfill across three services
@@ -54,6 +63,7 @@ I design and ship distributed backends and multi-agent AI products, from multi-t
 | Project | What it is |
 |---|---|
 | [DruidX](https://druidx.co/) | AI workspace where teams build custom agents, with human-in-the-loop review |
+| Agentic SQL Analytics | Plain-language questions answered from company data, with validated SQL and grounded numbers |
 | Manufacturing ERP | Work-order scheduling, item genealogy and reservation ledgers, from sales order to dispatch |
 | AI Agent Platform | 15-node LangGraph system with a DAG planner and six parallel specialists |
 | [VidyaLabs](https://vidyalabs.org/) | Multilingual AI tutoring for students and an assistant for teachers |
