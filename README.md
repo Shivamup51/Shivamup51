@@ -17,10 +17,12 @@ I design and ship distributed backends and multi-agent AI products, from multi-t
 ## Experience
 
 **Senior Software Engineer · EmployGenAI** · Apr 2026 – Present
-- Technical owner of a multi-tenant ERP/CRM platform; lead a team of three across sales, procurement, manufacturing, inventory and dispatch
-- Architected event-driven systems with Apache Kafka, dead-letter queues and real-time notifications
-- Built authentication and authorization, API gateway integrations, inventory and manufacturing engines
-- Drive architecture decisions, mentor developers and work directly with enterprise customers
+- Technical owner of a multi-tenant ERP/CRM platform; lead a team of three
+- Built the work-order scheduling and execution engine, with transactional work-center locks, event-driven and time-based automation, and operation-to-batch completion
+- Designed an append-only, idempotent item genealogy ledger with historical backfill across three services
+- Built a concurrency-safe shop-floor reservation ledger using guarded atomic updates and compensating rollbacks
+- Owned the sales-order-to-dispatch material pipeline, SFG demand planning and goods-receipt valuation with lot, batch and serial traceability
+- Co-developed the Kanban and Gantt interfaces for manufacturing execution
 
 **Software Development Engineer · Cognio Labs** · Jan 2025 – Feb 2026
 - Owned the architecture of [DruidX](https://druidx.co/), a multi-tenant agentic AI SaaS, from design to production
@@ -38,7 +40,7 @@ I design and ship distributed backends and multi-agent AI products, from multi-t
 | Project | What it is |
 |---|---|
 | [DruidX](https://druidx.co/) | AI workspace where teams build custom agents, with human-in-the-loop review |
-| Manufacturing ERP | Event-driven system taking a sales order through to dispatch |
+| Manufacturing ERP | Work-order scheduling, item genealogy and reservation ledgers, from sales order to dispatch |
 | AI Agent Platform | 15-node LangGraph system with a DAG planner and six parallel specialists |
 | [VidyaLabs](https://vidyalabs.org/) | Multilingual AI tutoring for students and an assistant for teachers |
 
